@@ -8,7 +8,7 @@
 
 1. **Cut-off date.** The reporting week ends on the last Friday before the run, computed automatically.
 2. **Data extraction.** Functions `consultar_*()` query AWS Athena through ODBC (homicides, thefts, assaults, extortion, domestic violence, sexual crimes, 123 emergency calls, arrests, seizures, noise complaints and more). Connection settings live in environment variables (`.Renviron.example`); no credentials are stored in the repository.
-3. **Cleaning and harmonization.** Functions `ajustar_*()` standardize neighborhood and *comuna* codes, coordinates and categories. Free-text fields are scrubbed of names and ID numbers before any output.
+3. **Cleaning and harmonization.** Functions `ajustar_*()` standardize neighborhood and *comuna* codes, coordinates and categories.
 4. **Analytics.** Year-over-year variation, rolling weekly comparisons, breakdowns by modality, weapon, time of day, sex and age, and hot-spot maps.
 5. **Geospatial layer.** `sf` with the city's official cartography (districts, *comunas*, neighborhoods, blocks, police quadrants) for heat maps and variation maps.
 6. **Report rendering.** R Markdown + LaTeX templates, one per report, compiled in parallel by a task queue (`Paralelo.R`) so the 28 reports render concurrently.
