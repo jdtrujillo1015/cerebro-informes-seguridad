@@ -11,7 +11,7 @@
 3. **Cleaning and harmonization.** Functions `ajustar_*()` standardize neighborhood and *comuna* codes, coordinates and categories. Free-text fields are scrubbed of names and ID numbers before any output.
 4. **Analytics.** Year-over-year variation, rolling weekly comparisons, breakdowns by modality, weapon, time of day, sex and age, and hot-spot maps.
 5. **Geospatial layer.** `sf` with the city's official cartography (districts, *comunas*, neighborhoods, blocks, police quadrants) for heat maps and variation maps.
-6. **Report rendering.** R Markdown + LaTeX templates, one per report, compiled in parallel by a task queue (`Paralelo.R`) that cut the weekly run time substantially.
+6. **Report rendering.** R Markdown + LaTeX templates, one per report, compiled in parallel by a task queue (`Paralelo.R`) so the 28 reports render concurrently.
 
 ## Reports produced
 
