@@ -1,0 +1,352 @@
+---
+output: 
+  pdf_document:
+    latex_engine: xelatex
+geometry: margin=0cm
+header-includes:
+  - \usepackage[absolute,overlay]{textpos}  
+  - \usepackage{graphicx}  
+  - \usepackage{xcolor}    
+  - \usepackage{fontspec} 
+  - \usepackage{ragged2e}
+  - \usepackage{verbatim}
+  - \usepackage{setspace} 
+---
+
+```{r, results='asis', echo=FALSE}
+cat(paste0("\\newcommand{\\rutabase}{", ruta_base, "}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_corte.tex}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_texto.tex}\n"))
+```
+
+<!-- PAGINA 1: MEDELLIN -->
+
+\newfontface\arialblack{Arial Black}
+\newfontface\arialnarrow{Arial Narrow}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/Imagenes/Medellin.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/actividades_Medellin.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/resultados_Medellin.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,10.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/mapa_actividades_Medellin.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,10.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Operativos realizados. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/problematicas_Medellin.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/comunas_Medellin.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/entidades_Medellin.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,12)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/establecimientos_Medellin.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: D1 -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/Imagenes/D1.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/actividades_D1.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/resultados_D1.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,10.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/mapa_actividades_D1.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,10.3)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Operativos zona urbana. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/problematicas_D1.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/comunas_D1.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/entidades_D1.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,12.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/establecimientos_D1.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: D2 -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/Imagenes/D2.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/actividades_D2.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/resultados_D2.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,10.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/mapa_actividades_D2.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,10.7)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Operativos zona urbana. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/problematicas_D2.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/comunas_D2.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/entidades_D2.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,12.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/establecimientos_D2.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 4: D3 -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/Imagenes/D3.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/actividades_D3.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/resultados_D3.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,10.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/mapa_actividades_D3.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,10.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Operativos zona urbana. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/problematicas_D3.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/comunas_D3.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/entidades_D3.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,12.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/establecimientos_D3.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 5: D4 -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/Imagenes/D4.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/actividades_D4.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/resultados_D4.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,10.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/mapa_actividades_D4.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,11)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Operativos zona urbana. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/problematicas_D4.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/comunas_D4.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/entidades_D4.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,12.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/establecimientos_D4.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 6: D5 -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/Imagenes/D5.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/actividades_D5.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/resultados_D5.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,10.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/mapa_actividades_D5.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,10.6)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Operativos zona urbana. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/problematicas_D5.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/comunas_D5.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/entidades_D5.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,12.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/General/establecimientos_D5.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 7: FUENTES -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Atlas_operativo/Imagenes/Fuentes.jpg"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.2,1.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Sistema Atlas - Sistema de Información para la Seguridad y la Convivencia (SISC). Registros del Equipo Operativo de la Subsecretaría Operativa de Seguridad. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Construcción: Sistema de Información para la Seguridad y la Convivencia (SISC)}
+        }
+    }
+\end{textblock}
+
+
+
+
+

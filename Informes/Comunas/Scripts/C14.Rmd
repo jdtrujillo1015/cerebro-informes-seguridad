@@ -1,0 +1,682 @@
+---
+output: 
+  pdf_document:
+    latex_engine: xelatex
+geometry: margin=0cm
+header-includes:
+  - \usepackage[absolute,overlay]{textpos}  
+  - \usepackage{graphicx}  
+  - \usepackage{xcolor}    
+  - \usepackage{fontspec} 
+  - \usepackage{ragged2e}
+  - \usepackage{verbatim}
+  - \usepackage{setspace} 
+---
+```{r, results='asis', echo=FALSE}
+cat(paste0("\\newcommand{\\rutabase}{", ruta_base, "}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_corte.tex}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_texto.tex}\n"))
+```
+
+<!-- PAGINA 1: PORTADA -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Portada_C14.png"}}
+\end{textblock}
+
+\newfontface\arialblack{Arial Black}
+\newfontface\arialnarrow{Arial Narrow}
+
+\begin{textblock}{6}(4,14.75)
+    \textcolor{white}{\LARGE \arialblack \textbf{\fechatexto}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 1: RESUMEN -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Resumen.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{8}(0.4,1.6)
+    \parbox{8in}{%
+        \justifying
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{A continuación se presentan la cantidad de casos de los delitos de alto impacto en la comuna y una comparación con el mismo periodo del año anterior, desde el primero de enero hasta la fecha de corte.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.5,4)
+\resizebox{7in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/resumen_comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(1.5,9)
+\resizebox{7in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/resumen_operatividad_comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(13.45,14.76)
+\resizebox{1.2in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Logo.png"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: HOMICIDIOS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Homicidios.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_homicidios_casosComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación casos de homicidio. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_homicidios_casos_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/sexo_comuna_14_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/edad_comuna_14_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Armas/tabla_armas_comuna14_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,12.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_homicidios_casos.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO A PERSONAS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Hurto_Personas.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_hurto_personasComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a personas. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_hurto_personas_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Armas/tabla_armas_comuna14_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,13.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_hurto_personas.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO DE MOTOS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Hurto_Motos.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_hurto_motosComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de motos. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_hurto_motos_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Armas/tabla_armas_comuna14_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,13)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_hurto_motos.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO DE CARROS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Hurto_Carros.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_hurto_carrosComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de carros. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_hurto_carros_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Armas/tabla_armas_comuna14_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,13)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_hurto_carros.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO A RESIDENCIAS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Hurto_Residencias.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_hurto_residenciasComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a residencias. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_hurto_residencias_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Armas/tabla_armas_comuna14_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_hurto_residencias.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO A COMERCIO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Hurto_Comercio.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_hurto_comercioComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a establecimientos de comercio. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_hurto_comercio_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Armas/tabla_armas_comuna14_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_hurto_comercio.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: EXTORSION -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/extorsion.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_extorsionComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_extorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por extorsión. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_extorsion_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_extorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_extorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_extorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,13.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_extorsion.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: LESIONES PERSONALES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Lesiones.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_lesiones_personalesComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por lesiones personales. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_lesiones_personales_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Armas/tabla_armas_comuna14_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,13.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_lesiones_personales.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: VIOLENCIA INTRAFAMILIAR -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/vif.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_violencia_intrafamiliarComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación casos de violencia intrafamiliar. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_violencia_intrafamiliar_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/sexo_comuna_14_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/edad_comuna_14_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(8.12,10.8) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Armas/tabla_armas_comuna4_violencia_intrafamiliar.pdf"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(8.12,11)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,13.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- <!-- PAGINA 3: VIOLENCIAS SEXUALES --> -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/ds.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/tabla_violencias_sexualesComuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Mensual/mensual_comuna14_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por delitos sexuales. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.3,8)
+\resizebox{2.8in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Variacion/Mapa_variación_violencias_sexuales_Comuna_14.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.05)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Anual/anual_14_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Modalidad/tabla_modalidad_comuna14_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/sexo_comuna_14_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/General/edad_comuna_14_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,11.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Comunas/tabla_comuna_14_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Operatividad/operatividad_comuna_14_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 20: FUENTES -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Comunas/Imagenes/Fuentes.jpg"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.2,1.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Homicidios: INML-CF, SIJIN, CTI, Secretaría de Seguridad y Convivencia como observador técnico. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Denuncias: SIJIN de la Policía Nacional. sistema SIEDCO, Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2.4)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Llamadas: Sistema I/CAD - Sistema Integrado de Emergencias y Seguridad Metropolitano (SIES-M), Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2.8)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Violencia intrafamiliar: Sistema Deyel. Subsecretaría de Gobierno Local y Convivencia. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,3.2)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Nota: Los datos reportados a nivel geográfico podrían diferir de los proporcionados por la fuente original (SIEDCO, Policía Nacional), dado que el SISC efectuó una validación geográfica empleando la información de la distribución territorial de los cuadrantes de Policía como método de verificación adicional.
+}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,4.1)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Construcción: Sistema de Información para la Seguridad y la Convivencia (SISC)}
+        }
+    }
+\end{textblock}
+
+
+
+
+
+
+
+

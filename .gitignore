@@ -1,0 +1,34 @@
+# Configuración local y credenciales
+.Renviron
+.Rproj.user/
+.Rhistory
+.RData
+
+# Datos (nunca subir datos de personas ni bases institucionales)
+Bases de datos/
+*.rds
+*.xlsx
+*.csv
+*.parquet
+
+# Salidas generadas al correr los informes
+Resultados/**
+!Resultados/**/
+!Resultados/**/.gitkeep
+Informes/**/*.pdf
+Informes/**/*.jpg
+Informes/**/*.png
+Informes/**/*.html
+Informes/**/*.tex
+Informes/**/*.log
+# ...excepto las imágenes fijas de portadas y logos
+!Informes/*/Imagenes/*.png
+!Informes/*/Imagenes/*.jpg
+!Informes/*/Imagenes/*.pdf
+
+# Archivos temporales
+*.log
+fecha_texto.tex
+fecha_corte.tex
+tmp-pdfcrop-*
+~$*

@@ -1,0 +1,51 @@
+# Cerebro: automated weekly public-safety reports (R)
+
+> *Español:* flujo automatizado en R que produce cada semana los informes de seguridad y convivencia de Medellín: consulta las bases en AWS Athena, calcula indicadores y variaciones, genera mapas y tablas, y compila los PDF en LaTeX en paralelo.
+
+**Cerebro** is the R pipeline I built to produce Medellín's weekly security and coexistence reports. One run queries the city's security data warehouse, computes indicators, builds maps and tables, and compiles more than 25 PDF reports (citywide, thematic and one per *comuna*) in parallel.
+
+## What it does
+
+1. **Cut-off date.** The reporting week ends on the last Friday before the run, computed automatically.
+2. **Data extraction.** Functions `consultar_*()` query AWS Athena through ODBC (homicides, thefts, assaults, extortion, domestic violence, sexual crimes, 123 emergency calls, arrests, seizures, noise complaints and more). Connection settings live in environment variables (`.Renviron.example`); no credentials are stored in the repository.
+3. **Cleaning and harmonization.** Functions `ajustar_*()` standardize neighborhood and *comuna* codes, coordinates and categories. Free-text fields are scrubbed of names and ID numbers before any output.
+4. **Analytics.** Year-over-year variation, rolling weekly comparisons, breakdowns by modality, weapon, time of day, sex and age, and hot-spot maps.
+5. **Geospatial layer.** `sf` with the city's official cartography (districts, *comunas*, neighborhoods, blocks, police quadrants) for heat maps and variation maps.
+6. **Report rendering.** R Markdown + LaTeX templates, one per report, compiled in parallel by a task queue (`Paralelo.R`) that cut the weekly run time substantially.
+
+## Reports produced
+
+| Report | Content |
+|---|---|
+| Comunas (21 reports) | Accumulated year report per *comuna*: crime trends, variation, modality, enforcement |
+| Hurtos | Theft by type (people, vehicles, motorcycles, businesses, homes, phones) |
+| NIA | High-impact crime indicators |
+| Convivencia | Fights, noise, drug use calls and police measures |
+| Género | Gender-based violence, femicides, domestic violence |
+| Violencias sexuales | Sexual crimes |
+| Ruido | Noise complaints and concentration maps |
+| Atlas operativo | Interventions and operations by district |
+| Plan de visualización | Indicator dashboard inputs |
+
+## Repository layout
+
+| Path | Content |
+|---|---|
+| `Cerebro_2.0.R` | Weekly run: dates, data loading, harmonization, report queue |
+| `Funciones.R` | ~5,000 lines of query, cleaning, analytics, mapping and export functions |
+| `Paralelo.R` | Parallel task queue for report rendering |
+| `Conexion.R` | Athena connection from environment variables |
+| `Informes/<report>/` | Master script and R Markdown/LaTeX templates for each report |
+| `Shapes/` | Public cartography of Medellín |
+
+## Stack
+
+R · tidyverse · sf · DBI/odbc · AWS Athena · arrow · gt · ggplot2 · R Markdown · LaTeX
+
+## Notes
+
+- The code cannot run without access to the institutional data warehouse; no data are included.
+- Institutional logos and cover images were removed from this public version.
+- The published reports are available on the Medellín security information system's website.
+
+Author: Juan David Trujillo

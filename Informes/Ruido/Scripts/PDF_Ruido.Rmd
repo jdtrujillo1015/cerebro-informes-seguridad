@@ -1,0 +1,463 @@
+---
+output: 
+  pdf_document:
+    latex_engine: xelatex
+geometry: margin=0cm
+header-includes:
+  - \usepackage[absolute,overlay]{textpos}  
+  - \usepackage{graphicx}  
+  - \usepackage{xcolor}    
+  - \usepackage{fontspec}  
+---
+```{r, results='asis', echo=FALSE}
+cat(paste0("\\newcommand{\\rutabase}{", ruta_base, "}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_corte.tex}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_texto.tex}\n"))
+```
+
+<!-- PAGINA 1: RUIDO TOTAL -->
+\begin{textblock}{7}(8.12,0.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Anual/anual_ruido_todo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Imagenes/Total.png"}}
+\end{textblock}
+
+\newfontface\arialblack{Arial Black}
+\newfontface\arialnarrow{Arial Narrow}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{\rutabase/Informes/Ruido/General/tablaruido_todo.pdf}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Tipos/tabla_cierreruido_todo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Mensual/mensual_ruido_todo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Variacion/Mapa_variacion_ruido_todo.pdf"}}
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,3.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Tipos/tabla_modalidadruido_todo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Comunas/tabla_comunasruido_todo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.1)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.6)
+\resizebox{3.8in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Concentracion/Concentracion_ruido_todo.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: RUIDO GENERAL -->
+\begin{textblock}{7}(8.12,0)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Anual/anual_ruido_general.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Imagenes/Positivos.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/General/tablaruido_general.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Mensual/mensual_ruido_general.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Variacion/Mapa_variacion_ruido_general.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,3.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Tipos/tabla_modalidadruido_general.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Comunas/tabla_comunasruido_general.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.1)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.6)
+\resizebox{3.8in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Concentracion/Concentracion_ruido_general.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: RUIDO NEGATIVOS -->
+\begin{textblock}{7}(8.12,0)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Anual/anual_ruido_negativos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Imagenes/Negativos.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/General/tablaruido_negativos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Mensual/mensual_ruido_negativos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Variacion/Mapa_variacion_ruido_negativos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,3.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Tipos/tabla_modalidadruido_negativos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Comunas/tabla_comunasruido_negativos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.1)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.6)
+\resizebox{3.8in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Concentracion/Concentracion_ruido_negativos.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: RUIDO SIN RECURSO -->
+\begin{textblock}{7}(8.12,0.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Anual/anual_ruido_sin_recurso.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Imagenes/Sin_Recurso.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.35)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/General/tablaruido_sin_recurso.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Mensual/mensual_ruido_sin_recurso.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Variacion/Mapa_variacion_ruido_sin_recurso.pdf"}}
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,3.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Tipos/tabla_modalidadruido_sin_recurso.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Comunas/tabla_comunasruido_sin_recurso.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.1)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.6)
+\resizebox{3.8in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Concentracion/Concentracion_ruido_sin_recurso.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: RUIDO RESIDENCIAL  -->
+\begin{textblock}{7}(8.12,0)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Anual/anual_ruido_vivienda.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Imagenes/Residencial.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/General/tablaruido_vivienda.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Mensual/mensual_ruido_vivienda.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Variacion/Mapa_variacion_ruido_vivienda.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Comunas/tabla_comunasruido_vivienda.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.1)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.6)
+\resizebox{3.8in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Concentracion/Concentracion_ruido_vivienda.pdf"}}
+\end{textblock}
+
+
+\null\vfill
+\newpage
+
+
+
+<!-- PAGINA 3: RUIDO COMERCIO  -->
+\begin{textblock}{7}(8.12,0)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Anual/anual_ruido_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Imagenes/Comercial.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/General/tablaruido_comercio.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Mensual/mensual_ruido_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Variacion/Mapa_variacion_ruido_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Comunas/tabla_comunasruido_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.1)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.6)
+\resizebox{3.8in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Concentracion/Concentracion_ruido_comercio.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+
+
+<!-- PAGINA 3: RUIDO EP  -->
+\begin{textblock}{7}(8.12,0)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Anual/anual_ruido_ep.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Imagenes/EP.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/General/tablaruido_ep.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Mensual/mensual_ruido_ep.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Variacion/Mapa_variacion_ruido_ep.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Comunas/tabla_comunasruido_ep.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.1)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración llamadas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.5,10.6)
+\resizebox{3.8in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Concentracion/Concentracion_ruido_ep.pdf"}}
+\end{textblock}
+
+
+\null\vfill
+\newpage
+
+
+
+<!-- PAGINA 20: FUENTES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Ruido/Imagenes/Fuentes.jpg"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.2,1.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \large \arialnarrow \textbf{Sistema I/CAD - Sistema Integrado de Emergencias y Seguridad Metropolitano (SIES-M), Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \large \arialnarrow \textbf{Nota:} Las llamadas recibidas por la agencia de la Policía Nacional en el SIES-M son clasificadas de la siguiente manera: \\[0.5em]
+            \textbullet{} \textbf{Caso positivo}: Hecho comprobado por el cuadrante de la Policía.\\
+            \textbullet{} \textbf{Caso negativo}: Hecho no comprobado por el cuadrante de la Policía.\\
+            \textbullet{} \textbf{Sin recurso disponible}: Hecho que no pudo ser atendido por falta de disponibilidad del cuadrante.\\
+            \textbullet{} \textbf{Sin competencia}: Hecho que no correspondía a la Policía Nacional.\\
+            \textbullet{} \textbf{Fuera de la jurisdicción}: Hecho ocurrido por fuera del Valle de Aburrá.
+        }
+    }
+\end{textblock}
+
+

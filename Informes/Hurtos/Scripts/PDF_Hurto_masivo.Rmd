@@ -1,0 +1,722 @@
+---
+output: 
+  pdf_document:
+    latex_engine: xelatex
+geometry: margin=0cm
+header-includes:
+  - \usepackage[absolute,overlay]{textpos}  
+  - \usepackage{graphicx}  
+  - \usepackage{xcolor}    
+  - \usepackage{fontspec}  
+---
+
+```{r, results='asis', echo=FALSE}
+cat(paste0("\\newcommand{\\rutabase}{", ruta_base, "}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_corte.tex}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_texto.tex}\n"))
+```
+
+<!-- PAGINA 1: HURTO A PERSONAS GENERAL -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Personas.jpg"}}
+\end{textblock}
+
+\newfontface\arialblack{Arial Black}
+\newfontface\arialnarrow{Arial Narrow}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_personas.pdf"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(0.07,2.5) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Encuesta/tabla_encuestahurto_personas.pdf"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a personas. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_personas"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Modalidad/tabla_modalidadhurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_personas.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: HURTO A PERSONAS ATRACO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Personas_Atraco.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_personas_atraco.pdf"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(0.07,2.5) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Encuesta/tabla_encuestahurto_personas_atraco"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_personas_atraco.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a personas (atraco). Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_personas_atraco"}}
+\end{textblock}
+
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Ultima semana/hurto_calificado"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por hurto calificado (violento) en la última semana}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_personas_atraco.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Jornadas/tabla_jornadashurto_personas_atraco.pdf"}}
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,11.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_personas_atraco.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+
+<!-- PAGINA 3: HURTO A PERSONAS NV -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Personas_NV.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_personas_nv.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_personas_nv.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a personas (no violento). Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_personas_nv"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Ultima semana/hurto_simple"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.4)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por hurto a personas (no violento) en la última semana}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Jornadas/tabla_jornadashurto_personas_nv.pdf"}}
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,10.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_personas_nv.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 4: HURTO DE CARROS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Carros.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_carros.pdf"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(0.07,2.5) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Encuesta/tabla_encuestahurto_carros"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de carros. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_carros"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Modalidad/tabla_modalidadhurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_carros.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 5: HURTO DE CARROS ATRACO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Carros_Atraco.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_carros_atraco.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_carros_atraco.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de carros (atraco). Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_carros_atraco"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Ultima semana/hurto_vehiculo_violento"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por hurto violento de carros en la última semana}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_carros_atraco.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Jornadas/tabla_jornadashurto_carros_atraco.pdf"}}
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,11.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_carros_atraco.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 6: HURTO DE CARROS HALADO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Carros_Halado.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_carros_halado.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_carros_halado.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de carros (halado). Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_carros_halado"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Ultima semana/hurto_vehiculo_NV"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.4)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por hurto no violento de carros en la última semana}
+        }
+    }
+\end{textblock}
+
+<!-- \begin{textblock}{7}(8.12,7.3) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_personas_atraco.pdf"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(8.12,8.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Jornadas/tabla_jornadashurto_carros_halado.pdf"}}
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,10.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_carros_halado.pdf"}}
+\end{textblock}
+
+
+\null\vfill
+\newpage
+
+
+<!-- PAGINA 7: HURTO DE MOTOS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Motos.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_motos.pdf"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(0.07,2.5) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Encuesta/tabla_encuestahurto_motos"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de motos. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_motos"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Modalidad/tabla_modalidadhurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_motos.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{7}(8.12,9.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_motos.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 8: HURTO DE MOTOS ATRACO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Motos_Atraco.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_motos_atraco.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_motos_atraco.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de motos (atraco). Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_motos_atraco"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Ultima semana/hurto_moto_violento"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por hurto violento de motos en la última semana}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Jornadas/tabla_jornadashurto_motos_atraco.pdf"}}
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,11.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_motos_atraco.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 9: HURTO DE MOTOS HALADO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Motos_Halado.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_motos_halado.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_motos_halado.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de motos (halado). Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_motos_halado"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Ultima semana/hurto_moto_NV"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.4)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por hurto no violento de motos en la última semana}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Jornadas/tabla_jornadashurto_motos_halado.pdf"}}
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,10.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_motos_halado.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 10: HURTO A RESIDENCIAS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Residencias.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_residencias.pdf"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(0.07,2.5) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Encuesta/tabla_encuestahurto_residencias"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a residencias. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_residencias"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Modalidad/tabla_modalidadhurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_residencias.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{7}(8.12,9.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_residencias"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_residencias.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+
+<!-- PAGINA 11: HURTO A COMERCIO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Comercio.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_comercio.pdf"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(0.07,2.5) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Encuesta/tabla_encuestahurto_comercio"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a comercio. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_comercio"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Modalidad/tabla_modalidadhurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_comercio"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_comercio.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 12: HURTO DE CELULAR -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Hurto_Celular.jpg"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/General/tablahurto_celular.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Mensual/mensual_hurto_celular.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de celular. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Variacion/Mapa_variacion_hurto_celular"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Anual/anual_hurto_celular.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Jornadas/tabla_jornadashurto_celular.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Modalidad/tabla_modalidadhurto_celular.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Armas/tabla_armashurto_celular.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Comunas/tabla_comunashurto_celular.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Operatividad/tabla_operatividadhurto_celular.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 13: FUENTES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Hurtos/Imagenes/Fuentes.jpg"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.2,1.2)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \large \arialnarrow \textbf{SIJIN de la Policía Nacional. sistema SIEDCO, Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+
+\begin{textblock}{8}(0.2,1.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \large \arialnarrow \textbf{Sistema I/CAD - Sistema Integrado de Emergencias y Seguridad Metropolitano (SIES-M), Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+
+\begin{textblock}{8}(0.2,1.8)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \large \arialnarrow \textbf{Encuesta de percepción de seguridad. convivencia ciudadana y niveles de victimización en Medellín. 2024.}
+        }
+    }
+\end{textblock}
+
+
+
+
+

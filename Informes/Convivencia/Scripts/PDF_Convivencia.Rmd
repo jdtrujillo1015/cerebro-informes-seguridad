@@ -1,0 +1,650 @@
+---
+output: 
+  pdf_document:
+    latex_engine: xelatex
+geometry: margin=0cm
+header-includes:
+  - \usepackage[absolute,overlay]{textpos}  
+  - \usepackage{graphicx}  
+  - \usepackage{xcolor}    
+  - \usepackage{fontspec} 
+  - \usepackage{ragged2e}
+  - \usepackage{verbatim}
+  - \usepackage{setspace} 
+---
+
+```{r, results='asis', echo=FALSE}
+cat(paste0("\\newcommand{\\rutabase}{", ruta_base, "}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_corte.tex}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_texto.tex}\n"))
+```
+
+<!-- PAGINA 1: PORTADA -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/Portada.png"}}
+\end{textblock}
+
+\newfontface\arialblack{Arial Black}
+\newfontface\arialnarrow{Arial Narrow}
+
+\begin{textblock}{6}(4,14.75)
+    \textcolor{white}{\LARGE \arialblack \textbf{\fechatexto}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: LLAMADAS RUIDO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/llamadas_ruido_total.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/General/tablaruido_total.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Cierre/tabla_cierreruido_total.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Mensual/mensual_ruido_total.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas al 123 por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Variacion/Mapa_variacion_ruido_total"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Calor/ruido_total"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por ruido. Año actual}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Modalidad/tabla_modalidadruido_total.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Comunas/tabla_comunasruido_total.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Jornadas/tabla_jornadaruido_total.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 4: MEDIDAS CORRECTIVAS RUIDO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/medidas_ruido.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.05)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/General/tablamedidas_ruido.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.35)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Modalidad/tabla_modalidadmedidas_ruido.pdf"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.07,3.2)
+    {\linespread{0.5}\footnotesize\arialnarrow\selectfont
+    \parbox{4.15in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \textbf{Artículo 33°. Comportamientos que afectan la tranquilidad y relaciones respetuosas de las personas.
+Literal a. Sonidos o ruidos en actividades, fiestas, reuniones o eventos similares que afecten la convivencia del vecindario, cuando generen molestia por su impacto auditivo, en cuyo caso podrán las autoridades de Policía desactivar temporalmente la fuente del ruido, en caso de que el residente se niegue a desactivarlo. Literal b. Cualquier medio de producción de sonidos o dispositivos o accesorios o maquinaria que produzcan ruidos, desde bienes muebles o inmuebles, en cuyo caso podrán las autoridades identificar, registrar y desactivar temporalmente la fuente del ruido, salvo sean originados en construcciones o reparaciones en horas permitidas.}
+        }
+    }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Mensual/mensual_medidas_ruido.pdf"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.07,4.2)
+    {\linespread{0.5}\footnotesize\arialnarrow\selectfont
+    \parbox{4.15in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \textbf{Art 93. Comportamientos relacionados con la seguridad y tranquilidad que afectan la actividad económica. Numeral 3. Generar ruidos o sonidos que afecten la tranquilidad de las personas o su entorno.}
+        }
+    }
+    }
+\end{textblock}
+
+
+\begin{textblock}{7}(0.07,8.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Variacion/Mapa_variacion_medidas_ruido"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación medidas correctivas por ruido. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Calor/medidas_ruido"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de medidas correctivas por ruido. Año actual}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Lugar/tabla_lugarmedidas_ruido.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Comunas/tabla_comunasmedidas_ruido.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Jornadas/tabla_jornadamedidas_ruido.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 5: LLAMADAS RIÑAS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/llamadas_rinas.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/General/tablarina.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Cierre/tabla_cierrerina.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Mensual/mensual_riña.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas al 123 por riñas. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Variacion/Mapa_variacion_riña"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Calor/rina"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por riñas. Año actual}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Comunas/tabla_comunasrina.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,13)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Jornadas/tabla_jornadarina.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 6: LESIONES PERSONALES (RIÑA) -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/lesiones_personales.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/General/tablalesiones_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Mensual/mensual_lesiones_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación lesiones personales por riñas. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,7.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Variacion/Mapa_variacion_lesiones_rinas"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Armas/tabla_armaslesiones_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Edad/tabla_edadlesiones_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Sexo/tabla_sexolesiones_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Comunas/tabla_comunaslesiones_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Jornadas/tabla_jornadalesiones_rinas.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 7: MEDIDAS CORRECTIVAS RIÑAS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/medidas_rinas.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.05)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.25)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/General/tablamedidas_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Modalidad/tabla_modalidadmedidas_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.07,3.7)
+    {\linespread{0.1}\footnotesize\arialnarrow\selectfont
+    \parbox{4.15in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \textbf{Artículo 27°. Comportamientos que ponen en riesgo la vida e integridad. Numeral 1. Reñir, incitar o incurrir en confrontaciones violentas que puedan derivar en agresiones físicas. Numeral 2. Lanzar objetos que puedan causar daño o sustancias peligrosas a personas. Numeral 3. Agredir físicamente a personas por cualquier medio. Numeral 4. Amenazar con causar un daño físico a personas por cualquier medio.}
+        }
+    }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.07,4.3)
+    {\linespread{0.1}\footnotesize\arialnarrow\selectfont
+    \parbox{4.15in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \textbf{Artículo 35°. Comportamientos que afectan las relaciones entre las personas y las autoridades. Numeral 6. Agredir por cualquier medio o lanzar objetos que puedan causar daño o sustancias que representen peligro a las autoridades de Policía.}
+        }
+    }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Mensual/mensual_medidas_rinas.pdf"}}
+
+\end{textblock}
+\begin{textblock}{8}(0.07,4.6)
+    {\linespread{0.1}\footnotesize\arialnarrow\selectfont
+    \parbox{4.15in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \textbf{Artículo 93°. Comportamientos relacionados con la seguridad y tranquilidad que afectan la actividad económica. Numeral 2. Auspiciar riñas o incurrir en confrontaciones violentas que puedan derivar en agresiones físicas o escándalos.}
+        }
+    }
+    }
+\end{textblock}
+
+
+
+\begin{textblock}{6}(0.07,8.2)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación medidas correctivas por riñas. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Variacion/Mapa_variacion_medidas_rinas"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Calor/medidas_rinas"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de medidas correctivas por riñas. Año actual}
+        }
+    }
+\end{textblock}
+
+
+\begin{textblock}{7}(8.12,7.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Lugar/tabla_lugarmedidas_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Comunas/tabla_comunasmedidas_rinas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Jornadas/tabla_jornadamedidas_rinas.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 8: LLAMADAS CONSUMO ESTUPEFACIENTES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/llamadas_spa.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/General/tablaconsumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Cierre/tabla_cierreconsumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Mensual/mensual_consumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas al 123 por consumo. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Variacion/Mapa_variacion_consumo"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Calor/consumo"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de llamadas al 123 por consumo. Año actual}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Modalidad/tabla_modalidadconsumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Comunas/tabla_comunasconsumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,13.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Jornadas/tabla_jornadaconsumo.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 9: MEDIDAS CORRECTIVAS CONSUMO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/medidas_spa.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.1)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/General/tablamedidas_consumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.35)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Modalidad/tabla_modalidadmedidas_consumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Mensual/mensual_medidas_consumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.07,3.4)
+    {\linespread{0.5}\footnotesize\arialnarrow\selectfont
+    \parbox{4.15in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \textbf{Artículo 140°. Comportamientos contrarios al cuidado e integridad del espacio público.
+Numeral 7. Consumir bebidas alcohólicas, sustancias psicoactivas o prohibidas en estadios, coliseos, centros deportivos, parques, hospitales, centros de salud y en general, en el espacio público, excepto en las actividades autorizadas por la autoridad competente. Numeral 8. Portar sustancias prohibidas en el espacio público. Numeral 13. Consumir, portar, distribuir, ofrecer o comercializar sustancias psicoactivas, inclusive la dosis personal, en el perímetro de centros educativos; además al interior de centros deportivos, y en parques. Numeral 14. Consumir, portar, distribuir, ofrecer o comercializar sustancias psicoactivas, incluso la dosis personal, en áreas o zonas del espacio público, tales como zonas históricas o declaradas de interés cultural, u otras establecidas por motivos de interés público, que sean definidas por el alcalde del municipio.}
+        }
+    }
+    }
+\end{textblock}
+
+
+
+\begin{textblock}{6}(0.07,7.9)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación medidas correctivas por consumo. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Variacion/Mapa_variacion_medidas_consumo"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Calor/medidas_consumo"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de medidas correctivas por consumo. Año actual}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Lugar/tabla_lugarmedidas_consumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Comunas/tabla_comunasmedidas_consumo.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Jornadas/tabla_jornadamedidas_consumo.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 10: HOMICIDIOS POR CONVIVENCIA -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/homicidios_convivencia.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.05)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.25)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/General/tablahomicidio_convivencia.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.25)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Sexo/tabla_sexohomicidio_convivencia.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Mensual/mensual_homicidio_convivencia.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.95)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Modalidad/tabla_modalidadhomicidio_convivencia.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Variacion/Mapa_variacion_homicidio_convivencia"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,8.05)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación homicidios por convivencia. Año corrido}
+        }
+    }
+\end{textblock}
+
+
+
+\begin{textblock}{7}(8.12,1.58)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Calor/homicidio_convivencia"}}
+\end{textblock}
+
+\begin{textblock}{6}(8.12,1.18)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Concentración de homicidios por convivencia. Año actual}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Armas/tabla_armashomicidio_convivencia.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Comunas/tabla_comunashomicidio_convivencia.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Jornadas/tabla_jornadahomicidio_convivencia.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 12: FUENTES -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Convivencia/Imagenes/Fuentes.jpg"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.2,1.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Llamadas: Sistema I/CAD - Sistema Integrado de Emergencias y Seguridad Metropolitano (SIES-M), Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Medidas correctivas: Sistema ASECO, Policía Nacional. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Lesiones personales: SIJIN de la Policía Nacional, sistema SIEDCO. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,3)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Homicidios: INML-CF, SIJIN, CTI, Secretaría de Seguridad y Convivencia como observador técnico. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,3.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Construcción: Sistema de Información para la Seguridad y la Convivencia (SISC)}
+        }
+    }
+\end{textblock}

@@ -1,0 +1,674 @@
+---
+output: 
+  pdf_document:
+    latex_engine: xelatex
+geometry: margin=0cm
+header-includes:
+  - \usepackage[absolute,overlay]{textpos}  
+  - \usepackage{graphicx}  
+  - \usepackage{xcolor}    
+  - \usepackage{fontspec} 
+  - \usepackage{ragged2e}
+  - \usepackage{verbatim}
+  - \usepackage{setspace} 
+---
+
+```{r, results='asis', echo=FALSE}
+cat(paste0("\\newcommand{\\rutabase}{", ruta_base, "}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_corte.tex}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_texto.tex}\n"))
+```
+
+<!-- PAGINA 1: PORTADA -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Portada.png"}}
+\end{textblock}
+
+\newfontface\arialblack{Arial Black}
+\newfontface\arialnarrow{Arial Narrow}
+
+\begin{textblock}{6}(4,14.75)
+    \textcolor{white}{\LARGE \arialblack \textbf{\fechatexto}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 1: RESUMEN -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Resumen.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{8}(0.4,1.6)
+    \parbox{8in}{%
+        \justifying
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{A continuación se presentan la cantidad de casos de los delitos de alto impacto en la ciudad y una comparación con el mismo periodo del año anterior, desde el primero de enero hasta la fecha de corte.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(1.5,4)
+\resizebox{7in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/resumen.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(1.5,9)
+\resizebox{7in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/resumen_operatividad.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(13.45,14.76)
+\resizebox{1.2in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Logo.png"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: HOMICIDIOS -->
+\begin{textblock}{7}(8.12,0.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Homicidios.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablahomicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhomicidios_casos.pdf"}}
+\end{textblock}
+
+
+\begin{textblock}{7}(0.07,3.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación casos de homicidio. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_homicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.45)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_edadhomicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_sexohomicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.45)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadhomicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Armas/tabla_armashomicidios_casos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,11.05)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunashomicidios_casos.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO A PERSONAS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Hurto_Personas.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablahurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a personas. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadhurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Armas/tabla_armashurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunashurto_personas.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_personas.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO DE MOTOS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Hurto_Motos.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablahurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de motos. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadhurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Armas/tabla_armashurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunashurto_motos.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_motos.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO DE CARROS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Hurto_Carros.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablahurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto de carros. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadhurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Armas/tabla_armashurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunashurto_carros.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_carros.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO A RESIDENCIAS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Hurto_Residencias.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablahurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a residencias. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadhurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Armas/tabla_armashurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunashurto_residencias.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_residencias.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: HURTO A COMERCIO -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Hurto_Comercio.jpg"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablahurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por hurto a establecimientos de comercio. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_hurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadhurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Armas/tabla_armashurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunashurto_comercio.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadhurto_comercio.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: EXTORSION -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/extorsion.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablaextorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_extorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por extorsión. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_extorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_extorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadextorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunasextorsion.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadextorsion.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: LESIONES PERSONALES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Lesiones.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablalesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por lesiones personales. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadlesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.2)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Armas/tabla_armaslesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunaslesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadlesiones_personales.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: VIOLENCIA INTRAFAMILIAR -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/vif.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablaviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación casos de violencia intrafamiliar. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_edadviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_sexoviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunasviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: VIOLENCIAS SEXUALES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/ds.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablaviolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por delitos sexuales. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadviolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_sexoviolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.35)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_edadviolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunasviolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.25)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadviolencias_sexuales.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 20: FUENTES -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Fuentes.jpg"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.2,1.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Homicidios: INML-CF, SIJIN, CTI, Secretaría de Seguridad y Convivencia como observador técnico. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Denuncias: SIJIN de la Policía Nacional. sistema SIEDCO, Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2.4)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Llamadas: Sistema I/CAD - Sistema Integrado de Emergencias y Seguridad Metropolitano (SIES-M), Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2.8)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Violencia intrafamiliar: Sistema Deyel. Subsecretaría de Gobierno Local y Convivencia. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,3.2)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Nota: Los datos reportados a nivel geográfico podrían diferir de los proporcionados por la fuente original (SIEDCO, Policía Nacional), dado que el SISC efectuó una validación geográfica empleando la información de la distribución territorial de los cuadrantes de Policía como método de verificación adicional.
+}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,4.1)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Construcción: Sistema de Información para la Seguridad y la Convivencia (SISC)}
+        }
+    }
+\end{textblock}
+
+
+
+
+

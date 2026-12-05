@@ -1,0 +1,439 @@
+---
+output: 
+  pdf_document:
+    latex_engine: xelatex
+geometry: margin=0cm
+header-includes:
+  - \usepackage[absolute,overlay]{textpos}  
+  - \usepackage{graphicx}  
+  - \usepackage{xcolor}    
+  - \usepackage{fontspec} 
+  - \usepackage{ragged2e}
+  - \usepackage{verbatim}
+  - \usepackage{setspace} 
+---
+
+```{r, results='asis', echo=FALSE}
+cat(paste0("\\newcommand{\\rutabase}{", ruta_base, "}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_corte.tex}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_texto.tex}\n"))
+```
+
+<!-- PAGINA 1: PORTADA -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Genero/Imagenes/Portada.png"}}
+\end{textblock}
+
+\newfontface\arialblack{Arial Black}
+\newfontface\arialnarrow{Arial Narrow}
+
+\begin{textblock}{6}(4,14.75)
+    \textcolor{white}{\LARGE \arialblack \textbf{\fechatexto}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 2: HOMICIDIOS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Genero/Imagenes/homicidios.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.1)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Participacion/tabla_participacionhomicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/General/tablahomicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Mensual/mensual_homicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación homicidios mujeres. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Variacion/Mapa_variacion_homicidios"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Modalidad/tabla_modalidadhomicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Armas/tabla_armashomicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Edad/tabla_edadhomicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Lugar/tabla_lugarhomicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Pais/tabla_paishomicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,11)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Comunas/tabla_comunashomicidios.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: FEMINICIDIOS -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Genero/Imagenes/feminicidios.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.1)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Participacion/tabla_participacionfeminicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/General/tablafeminicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Mensual/mensual_feminicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación feminicidios. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Variacion/Mapa_variacion_feminicidios"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(8.12,1.1) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Modalidad/tabla_modalidadfeminicidios.pdf"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Armas/tabla_armasfeminicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Edad/tabla_edadfeminicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Lugar/tabla_lugarfeminicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Pais/tabla_paisfeminicidios.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,11)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Comunas/tabla_comunasfeminicidios.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 4: VIOLENCIA INTRAFAMILIAR -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Genero/Imagenes/violencia_intrafamiliar.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.1)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Participacion/tabla_participacionviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/General/tablaviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Mensual/mensual_violencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación violencia intrafamiliar mujeres. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Variacion/Mapa_variacion_violencia_intrafamiliar"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Modalidad/tabla_modalidadviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Armas/tabla_armasviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Edad/tabla_edadviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Lugar/tabla_lugarviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Comunas/tabla_comunasviolencia_intrafamiliar.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 5: LESIONES PERSONALES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Genero/Imagenes/lesiones_personales.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.1)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Participacion/tabla_participacionlesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/General/tablalesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Mensual/mensual_lesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación lesiones personales mujeres. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Variacion/Mapa_variacion_lesiones_personales"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Modalidad/tabla_modalidadlesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Armas/tabla_armaslesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Edad/tabla_edadlesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Pais/tabla_paislesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Lugar/tabla_lugarlesiones_personales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,11)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Comunas/tabla_comunaslesiones_personales.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 6: DELITOS SEXUALES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Genero/Imagenes/delitos_sexuales.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.1)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Participacion/tabla_participaciondelitos_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/General/tabladelitos_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Mensual/mensual_delitos_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación delitos sexuales mujeres. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Variacion/Mapa_variacion_delitos_sexuales"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Modalidad/tabla_modalidaddelitos_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Armas/tabla_armasdelitos_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Edad/tabla_edaddelitos_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Pais/tabla_paisdelitos_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Lugar/tabla_lugardelitos_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,11.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Comunas/tabla_comunasdelitos_sexuales.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 7: ESCNNA -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Genero/Imagenes/escnna.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.1)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Participacion/tabla_participacionESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/General/tablaESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Mensual/mensual_ESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.8)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación ESCNNA mujeres. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8.3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Variacion/Mapa_variacion_ESCNNA"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Modalidad/tabla_modalidadESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,3.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Armas/tabla_armasESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Edad/tabla_edadESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Pais/tabla_paisESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Lugar/tabla_lugarESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,11)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Genero/Comunas/tabla_comunasESCNNA.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 8: FUENTES -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Genero/Imagenes/Fuentes.jpg"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.2,1.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Homicidios y feminicidios: INML-CF, SIJIN, CTI, Secretaría de Seguridad y Convivencia como observador técnico. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Violencia intrafamiliar: Sistema Deyel. Subsecretaría de Gobierno Local y Convivencia. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,3)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Lesiones personales, delitos sexuales y ESCNNA: SIJIN de la Policía Nacional, sistema SIEDCO. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,3.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Construcción: Sistema de Información para la Seguridad y la Convivencia (SISC)}
+        }
+    }
+\end{textblock}

@@ -1,0 +1,314 @@
+---
+output: 
+  pdf_document:
+    latex_engine: xelatex
+geometry: margin=0cm
+header-includes:
+  - \usepackage[absolute,overlay]{textpos}  
+  - \usepackage{graphicx}  
+  - \usepackage{xcolor}    
+  - \usepackage{fontspec} 
+  - \usepackage{ragged2e}
+  - \usepackage{verbatim}
+  - \usepackage{setspace} 
+---
+```{r, results='asis', echo=FALSE}
+cat(paste0("\\newcommand{\\rutabase}{", ruta_base, "}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_corte.tex}\n"))
+cat(paste0("\\input{", ruta_base, "/fecha_texto.tex}\n"))
+```
+
+<!-- PAGINA 1: PORTADA -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Imagenes/Portada.png"}}
+\end{textblock}
+
+\newfontface\arialblack{Arial Black}
+\newfontface\arialnarrow{Arial Narrow}
+
+\begin{textblock}{6}(4,14.75)
+    \textcolor{white}{\LARGE \arialblack \textbf{\fechatexto}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+
+<!-- PAGINA 2: SIVIGILA -->
+\begin{textblock}{7}(8.12,0.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Anual/anual_sivigila.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Imagenes/sivigila.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.1)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.35)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/General/tablasivigila_df.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,2.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Tipos/tabla_modalidad_pais.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/General/tabla_sexosivigila_df.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,4.8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Mensual/mensual_sivigila_df.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,8.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación personas atendidas. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.3,8.9)
+\resizebox{3.8in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Variacion/Mapa_variacion_sivigila_df.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/General/tabla_edadsivigila_df.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.45)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Tipos/tabla_modalidad_identidad_genero.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Tipos/tabla_modalidad_violencia_sexual.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Comunas/tabla_comunassivigila_df.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.25)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Tipos/tabla_modalidad_sexo_agresor.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 3: Violencias_sexuales -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Imagenes/ds.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablaViolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_Violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por delitos sexuales. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_Violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_Violencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadViolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,6.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_sexoViolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7.35)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_edadViolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,10.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunasViolencias_sexuales.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,15.25)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadViolencias_sexuales.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 4: ESCNNA -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Imagenes/escnna.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tablaESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Mensual/mensual_ESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación denuncias por ESCNNA. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Variacion/Mapa_variacion_ESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Anual/anual_ESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,4.9)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Modalidad/tabla_modalidadESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,7)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_sexoESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/General/tabla_edadESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,9.5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Comunas/tabla_comunasESCNNA.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,14.4)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/NIA/Operatividad/tabla_operatividadESCNNA.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 5: LLAMADAS 123 -->
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Imagenes/123.png"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,1.15)
+    \textcolor{gray}{\large \arialblack \textbf{Fecha de corte: \fechatexto.}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,1.6)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/General/tablads_general.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(0.07,3)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Mensual/mensual_ds_general.pdf"}}
+\end{textblock}
+
+\begin{textblock}{6}(0.07,7.5)
+    \parbox{4.15in}{%
+        \centering
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialblack \textbf{Variación llamadas por violencias sexuales. Año corrido}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{7}(0.07,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Variacion/Mapa_variacion_ds_general.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,1.15)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Anual/anual_llamadas_ds.pdf"}}
+\end{textblock}
+
+\begin{textblock}{7}(8.12,5)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Jornadas/tabla_jornadasds_general.pdf"}}
+\end{textblock}
+
+<!-- \begin{textblock}{7}(8.12,7.2) -->
+<!-- \resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Tipos/tabla_modalidad_pais.pdf"}} -->
+<!-- \end{textblock} -->
+
+\begin{textblock}{7}(8.12,8)
+\resizebox{4.15in}{!}{\includegraphics{"\rutabase/Informes/Violencias_sexuales/Comunas/tabla_comunasds_general.pdf"}}
+\end{textblock}
+
+\null\vfill
+\newpage
+
+<!-- PAGINA 20: FUENTES -->
+
+\begin{textblock}{7}(0,0)
+\resizebox{8.5in}{!}{\includegraphics{"\rutabase/Informes/NIA/Imagenes/Fuentes.jpg"}}
+\end{textblock}
+
+\begin{textblock}{8}(0.2,1.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Denuncias: SIJIN de la Policía Nacional. sistema SIEDCO, Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Llamadas: Sistema I/CAD - Sistema Integrado de Emergencias y Seguridad Metropolitano (SIES-M), Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,2.5)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Personas atendidas en salud: Sistema SIVIGILA. Secretaría de Salud. Consultado el \fechaconsulta.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,3)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Nota: Los datos reportados a nivel geográfico podrían diferir de los proporcionados por la fuente original (SIEDCO, Policía Nacional), dado que el SISC efectuó una validación geográfica empleando la información de la distribución territorial de los cuadrantes de Policía como método de verificación adicional.}
+        }
+    }
+\end{textblock}
+
+\begin{textblock}{8}(0.2,3.9)
+    \parbox{8in}{%
+        \raggedright
+        \textcolor[rgb]{0.3,0.3,0.3}{%
+            \Large \arialnarrow \textbf{Construcción: Sistema de Información para la Seguridad y la Convivencia (SISC)}
+        }
+    }
+\end{textblock}
