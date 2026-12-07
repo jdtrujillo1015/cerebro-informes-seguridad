@@ -4,6 +4,21 @@
 
 **Cerebro** is the R pipeline I built to produce Medellín's weekly security and coexistence reports. One run queries the city's security data warehouse, computes indicators, builds maps and tables, and compiles more than 25 PDF reports (citywide, thematic and one per *comuna*) in parallel.
 
+## In production
+
+The reports are published every week by the Mayor's Office of Medellín on the [Security and Coexistence Information System (SISC) page](https://www.medellin.gov.co/es/secretaria-seguridad/sisc/), under **Dateos**: one citywide report and one per *comuna* and *corregimiento*, for 2025 and 2026. Two pages from the citywide report of 27 November 2026:
+
+<table>
+<tr>
+<td width="50%"><img src="docs/dateo_resumen.png" alt="Summary: high-impact crime and enforcement, 2025 vs 2026"></td>
+<td width="50%"><img src="docs/dateo_hurto_personas.png" alt="Theft from persons: trends, modality, weapon and variation map by neighborhood"></td>
+</tr>
+<tr>
+<td><sub>Summary table: high-impact crime and enforcement, year to date vs. same period last year.</sub></td>
+<td><sub>Theft from persons: monthly and yearly trends, modality, weapon, neighborhood variation map and breakdown by <i>comuna</i>.</sub></td>
+</tr>
+</table>
+
 ## What it does
 
 1. **Cut-off date.** The reporting week ends on the last Friday before the run, computed automatically.
@@ -45,7 +60,6 @@ R · tidyverse · sf · DBI/odbc · AWS Athena · arrow · gt · ggplot2 · R Ma
 ## Notes
 
 - The code cannot run without access to the institutional data warehouse; no data are included.
-- Institutional logos and cover images were removed from this public version.
-- The published reports are available on the Medellín security information system's website.
+- Institutional logos and cover images were removed from the templates in this public version; the screenshots above come from the published reports.
 
 Author: Juan David Trujillo
